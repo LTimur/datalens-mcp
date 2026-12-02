@@ -1,0 +1,17 @@
+[project]
+name = "dl-mcp"
+version = "0.1.0"
+description = "MCP-сервер управления DataLens (датасеты, чарты, дашборды, вкладки) поверх нашего модуля datalens.py"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.2,<2",
+    "requests>=2.31",
+    "PyJWT>=2.8",
+    "cryptography>=42",
+]
+
+[project.scripts]
+dl-mcp = "server:main"
+
+[tool.setuptools]
+py-modules = ["server"]
